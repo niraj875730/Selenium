@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+    <line>
+      <![CDATA[Login success]]>
+    </line>
+  </reporter-output>
+  <suite started-at="2026-04-20T16:52:43 IST" name="Default suite" finished-at="2026-04-20T16:54:48 IST" duration-ms="124980">
+    <groups>
+    </groups>
+    <test started-at="2026-04-20T16:52:43 IST" name="Default test" finished-at="2026-04-20T16:54:48 IST" duration-ms="124980">
+      <class name="testcases.TestHRM">
+        <test-method is-config="true" signature="setUP()[pri:0, instance:testcases.TestHRM@6a78afa0]" started-at="2026-04-20T16:52:43 IST" name="setUP" finished-at="2026-04-20T16:52:50 IST" duration-ms="6230" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUP -->
+        <test-method signature="loginTest()[pri:0, instance:testcases.TestHRM@6a78afa0]" started-at="2026-04-20T16:52:50 IST" name="loginTest" finished-at="2026-04-20T16:53:13 IST" duration-ms="23251" status="PASS">
+          <reporter-output>
+            <line>
+              <![CDATA[Login success]]>
+            </line>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method signature="jobCategoryTest()[pri:1, instance:testcases.TestHRM@6a78afa0]" started-at="2026-04-20T16:53:13 IST" name="jobCategoryTest" finished-at="2026-04-20T16:53:44 IST" depends-on-methods="testcases.TestHRM.loginTest" duration-ms="31455" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- jobCategoryTest -->
+        <test-method signature="locationTest()[pri:2, instance:testcases.TestHRM@6a78afa0]" started-at="2026-04-20T16:53:44 IST" name="locationTest" finished-at="2026-04-20T16:54:12 IST" depends-on-methods="testcases.TestHRM.loginTest" duration-ms="27898" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- locationTest -->
+        <test-method signature="skillAndLogoutTest()[pri:3, instance:testcases.TestHRM@6a78afa0]" started-at="2026-04-20T16:54:12 IST" name="skillAndLogoutTest" finished-at="2026-04-20T16:54:40 IST" depends-on-methods="testcases.TestHRM.loginTest" duration-ms="28166" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- skillAndLogoutTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.TestHRM@6a78afa0]" started-at="2026-04-20T16:54:40 IST" name="tearDown" finished-at="2026-04-20T16:54:48 IST" duration-ms="7835" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcases.TestHRM -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

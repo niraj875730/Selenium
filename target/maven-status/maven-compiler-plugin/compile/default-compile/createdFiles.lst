@@ -1,0 +1,7 @@
+pages\JobCategoryPage.class
+utils\Screenshot.class
+pages\LocationPage.class
+pages\SkillPage.class
+browserdriver\BrowserDriver.class
+pages\LoginLogoutPage.class
+utils\ReadConfig.class
